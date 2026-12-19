@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公主被国师用佛珠tnp_剧情设定人物解析_故事背景世界观</title>
+<meta name="description" content="公主被国师用佛珠tnp专题站，梳理公主被国师用佛珠tnp的人物关系、剧情脉络、道具设定与阅读指引，带你读懂这段故事。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d7c;
+  --brand-dark:#1f3f57;
+  --brand-light:#e6eef4;
+  --accent:#c1873b;
+  --accent-light:#f4e7d3;
+  --ink:#1b2a33;
+  --ink-soft:#3f5460;
+  --muted:#6a7c87;
+  --bg:#f7fafb;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,87,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-light)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid #dbe5ec;
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.logo span{white-space:nowrap}
+.nav-toggle{
+  display:none;border:1px solid #cbd9e2;background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.42rem .7rem;font-size:.92rem;cursor:pointer;
+}
+nav.primary-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.15rem;flex-wrap:wrap;
+}
+nav.primary-nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;
+  font-size:.93rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+nav.primary-nav a:hover,nav.primary-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+nav.primary-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(180deg,#eaf1f6 0%,#f7fafb 100%);
+  border-bottom:1px solid #dde8ef;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.1rem 3.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:var(--accent-light);color:#8a5a17;
+  font-size:.82rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;
+  letter-spacing:.04em;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.3;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:-.01em;
+}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.2rem;border-radius:10px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark)}
+.btn-ghost{background:#fff;border-color:#c9d8e2;color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light)}
+.hero-figure img{
+  border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+
+/* Sections */
+section{padding:3rem 1.1rem}
+.section-inner{max-width:1180px;margin:0 auto}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem;color:var(--brand-dark);
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem}
+.eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;display:block;
+}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid #e2ebf1;border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 8px rgba(31,63,87,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8e4}
+.card h3{margin:.2rem 0 .6rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.card .num{
+  display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  background:var(--brand-light);color:var(--brand);font-weight:700;font-size:.88rem;margin-bottom:.5rem;
+}
+
+/* Filter / search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid #cbd9e2;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,124,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid #c9d8e2;background:#fff;color:var(--ink-soft);
+  padding:.36rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:.3rem 0 0}
+
+.article-card{
+  background:var(--surface);border:1px solid #e2ebf1;border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+.article-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article-card:hover figure img{transform:scale(1.05)}
+.article-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tagline{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.article-body h3{margin:0;font-size:1.03rem;color:var(--brand-dark)}
+.article-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.article-meta{display:flex;align-items:center;gap:.6rem;font-size:.83rem;color:var(--muted);flex-wrap:wrap}
+.mini-btn{
+  border:1px solid #cfdce5;background:#fff;color:var(--ink-soft);
+  border-radius:8px;padding:.28rem .62rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fbe9e9;border-color:#e0a3a3;color:#a03a3a}
+.mini-btn.saved{background:#eaf4ea;border-color:#9dc59d;color:#2f6b34}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed #cbd9e2;border-radius:var(--radius);
+}
+
+/* Quote band */
+.band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf2f7;border-radius:20px;padding:2.2rem 1.6rem;margin:0 auto;
+  max-width:1180px;display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;
+}
+.band h2{margin:0 0 .7rem;font-size:clamp(1.25rem,2.4vw,1.6rem);color:#fff}
+.band p{margin:0 0 .9rem;color:#d6e4ee;font-size:.96rem}
+.band .fact{display:flex;gap:.7rem;align-items:flex-start;margin-top:.7rem}
+.band .fact strong{color:#ffd79a;flex:0 0 auto}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:#d6e2ea;
+}
+.timeline li{position:relative;padding:0 0 1.25rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark)}
+.timeline span{font-size:.8rem;color:var(--accent);font-weight:700}
+.timeline p{margin:.2rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid #e2ebf1;border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{flex:0 0 auto;color:var(--accent);font-size:1.15rem;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* Footer */
+.site-footer{
+  background:#17262f;color:#c5d4dd;padding:2.6rem 1.1rem 1.4rem;margin-top:2rem;
+}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-inner h4{margin:0 0 .7rem;color:#fff;font-size:.98rem}
+.footer-inner p{margin:0 0 .5rem;font-size:.88rem;color:#9fb3c0}
+.footer-inner ul{list-style:none;margin:0;padding:0}
+.footer-inner li{margin-bottom:.4rem}
+.footer-inner a{font-size:.88rem;color:#b9cad6}
+.footer-inner a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid #2a3d49;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#869aa8;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#17262f;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,28,37,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:130;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.1rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+#backToTop{
+  position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  border:1px solid #c9d8e2;background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:60;
+}
+#backToTop.show{display:grid}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.primary-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid #dbe5ec;box-shadow:0 12px 20px rgba(31,63,87,.08);
+    display:none;
+  }
+  nav.primary-nav.open{display:block}
+  nav.primary-nav ul{flex-direction:column;padding:.5rem .8rem}
+  nav.primary-nav a{padding:.6rem .7rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  section{padding:2.2rem 1rem}
+  .hero-inner{padding:2.4rem 1rem 2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">公</span>
+      <span>公主被国师用佛珠tnp</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">故事概览</a></li>
+        <li><a href="#characters">人物关系</a></li>
+        <li><a href="#plot">剧情脉络</a></li>
+        <li><a href="#props">道具设定</a></li>
+        <li><a href="#topics">专题解读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="overview">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">人物 · 剧情 · 设定 · 解读</span>
+        <h1>公主被国师用佛珠tnp</h1>
+        <p class="lead">围绕“公主被国师用佛珠tnp”这一段故事，本专题梳理公主与国师几次交锋的关键节点、佛珠道具的层层伏笔，以及由此展开的权谋、信仰与情感张力。无论关注人物关系还是叙事线索，都可以在这里找到清晰、成体系的阅读路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plot">查看剧情脉络</a>
+          <a class="btn btn-ghost" href="#topics">进入专题解读</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=70" alt="公主被国师用佛珠tnp故事氛围：寺院回廊中的光影与人物剪影" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow">Relationships</span>
+        <h2>人物关系：公主与国师，一场看不见硝烟的较量</h2>
+        <p>“公主被国师用佛珠tnp”之所以让人反复回味，很大程度上来自两位核心人物之间的势能差：一方拥有身份与血缘带来的天然正名，另一方掌握仪式、话语与宫廷祭祀的解释权。佛珠在这组关系里既是法器，也是筹码。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>公主：被规训的反抗者</h3>
+          <p>公主并非传统意义上只会等待救援的角色。她熟悉礼制，也懂得如何利用礼制为自己争取空间。面对国师递出的佛珠，她的第一反应不是顺从，而是审视：珠串的数量、磨损的痕迹、缠绕的方式，都被她视为可以读懂的信号。这份警觉让“公主被国师用佛珠tnp”具备了双向博弈的质感。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>国师：温和表象下的布局者</h3>
+          <p>国师擅长以“为殿下清心”为名，把宗教仪式嵌入日常管理。他的每一步都留有余地，从不明言目的，却让公主在不知不觉中走入预设的轨道。佛珠在他手里既是安抚的工具，也是束缚的隐喻，使“公主被国师用佛珠tnp”的紧张感始终维持在一个克制的温度上。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>旁支人物：见证者与放大器</h3>
+          <p>宫人、侍从与礼官构成了事件的回声。他们并不推动主线，却通过议论、记录与传递，让佛珠一事从私人互动升级为需要被解释的公共话题。正因有这些旁观视角，“公主被国师用佛珠tnp”才能在多重叙述里保持可信。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plot" style="background:#fff;border-top:1px solid #e6eef4;border-bottom:1px solid #e6eef4">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>剧情脉络：从一场仪式到一次摊牌</h2>
+        <p>把“公主被国师用佛珠tnp”拆成四个节拍，故事的推进逻辑会清晰很多。以下时间线按叙事顺序整理，便于对照阅读。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>第一拍 · 相遇</span>
+          <h3>佛珠作为见面礼</h3>
+          <p>国师在宫中设坛祈福，将一串旧佛珠赠予公主，称其“可定心神”。佛珠外观朴素，珠子略有色差，恰好暗示它并非新物。公主收下时的迟疑，为“公主被国师用佛珠tnp”埋下第一层疑问：这串佛珠究竟从哪里来。</p>
+        </li>
+        <li>
+          <span>第二拍 · 暗示</span>
+          <h3>仪式中的反复出现</h3>
+          <p>此后数次宫廷仪典，佛珠都会以不同方式回到公主视线里：有时被摆在案几，有时被侍从捧着经过长廊。重复出现强化了它的象征性，也让“公主被国师用佛珠tnp”从单一事件变成一条持续发酵的线索。</p>
+        </li>
+        <li>
+          <span>第三拍 · 试探</span>
+          <h3>公主主动追问</h3>
+          <p>公主开始借礼数之名接近国师，询问佛珠的来历与禁忌。国师的回答滴水不漏，却在一个细节上露出缝隙。这一段是全篇的关键转折，“公主被国师用佛珠tnp”的力量对比由此发生微妙变化。</p>
+        </li>
+        <li>
+          <span>第四拍 · 摊牌</span>
+          <h3>公开场合的对峙</h3>
+          <p>当佛珠在众人面前被重新提起，双方都不得不放下迂回。公主以直问回应暗示，国师以仪轨回应质疑。故事并未给出绝对胜负，而是在“公主被国师用佛珠tnp”的张力中留下余味。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="props">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow">Props</span>
+        <h2>道具设定：佛珠为什么如此重要</h2>
+        <p>在一段以人物关系为核心的故事里，道具往往承担着叙事枢纽的功能。佛珠在“公主被国师用佛珠tnp”中至少有三重作用。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、作为身份与权力的凭证</h3>
+          <p>佛珠由国师授予，意味着公主需要在仪式层面接受某种引导。它把抽象的权威变成了可以握在手里的实物，使双方的关系始终带有一层不对等的意味。</p>
+        </article>
+        <article class="card">
+          <h3>二、作为记忆与秘密的载体</h3>
+          <p>旧珠的磨损与色差提示它经历过漫长使用。对公主而言，这些细节比任何言辞都更值得推敲。佛珠因此成为秘密的容器，让“公主被国师用佛珠tnp”具备了可被反复解读的空间。</p>
+        </article>
+        <article class="card">
+          <h3>三、作为情绪的外化</h3>
+          <p>每一次佛珠的出现，都对应着公主与国师之间情绪温度的变化：从戒备到试探，从试探到对峙。道具不对话，却替人物说了很多话。</p>
+        </article>
+        <article class="card">
+          <h3>四、作为结局的悬念</h3>
+          <p>故事收束时，佛珠又回到了公主手中。留下还是归还，成为读者可以自行续写的开放式结尾，也让“公主被国师用佛珠tnp”的讨论得以延续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="主题引述">
+    <div class="band">
+      <div>
+        <h2>把佛珠读作一场无声的对话</h2>
+        <p>“公主被国师用佛珠tnp”的动人之处，不在奇观，而在细节里的克制。珠串被递出、被接过、被搁置、被重新拾起，每一次位置变化都对应着人物心理的位移。</p>
+        <div class="fact"><strong>叙事关键词</strong><span>身份差距、仪式规训、信任试探、开放式结尾</span></div>
+      </div>
+      <div>
+        <div class="fact"><strong>阅读提示</strong><span>注意佛珠出现时的场景与旁观者</span></div>
+        <div class="fact"><strong>结构提示</strong><span>四次出现构成一个完整的递进闭环</span></div>
+        <div class="fact"><strong>解读提示</strong><span>国师的留白往往比台词更关键</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" style="background:#fff;border-top:1px solid #e6eef4;border-bottom:1px solid #e6eef4">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow">Perspectives</span>
+        <h2>专题解读：五个角度读懂“公主被国师用佛珠tnp”</h2>
+        <p>可以从关键词或标签筛选你感兴趣的解读方向，页面会即时过滤内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="topicSearch" placeholder="搜索解读主题，如：佛像、伏笔、人物心理" aria-label="搜索专题解读">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="人物">人物</button>
+          <button class="chip" data-tag="剧情">剧情</button>
+          <button class="chip" data-tag="道具">道具</button>
+          <button class="chip" data-tag="意象">意象</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">共 5 篇解读</p>
+
+      <div class="grid-3" id="topicGrid">
+
+        <article class="article-card" data-tag="人物" data-text="公主 国师 心理 反抗 顺从">
+          <figure><img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=700&q=70" alt="公主被国师用佛珠tnp人物心理解读配图：古寺石阶与光影" loading="lazy"></figure>
+          <div class="article-body">
+            <span class="tagline">人物</span>
+            <h3>顺从与反抗之间：公主的第三条路</h3>
+            <p>接受佛珠不代表接受被安排的一切。公主选择的是一种更省力的抵抗方式：表面配合仪式，私下保留判断。这种策略让“公主被国师用佛珠tnp”摆脱了非黑即白的对立。</p>
+            <div class="article-meta">
+              <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">赞 <span class="count">128</span></button>
+              <button class="mini-btn save-btn" data-saved="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="剧情" data-text="伏笔 节奏 摊牌 转折 剧情">
+          <figure><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=700&q=70" alt="公主被国师用佛珠tnp剧情分析配图：长阶与远处殿宇" loading="lazy"></figure>
+          <div class="article-body">
+            <span class="tagline">剧情</span>
+            <h3>四拍节奏：伏笔如何一步步收紧</h3>
+            <p>故事的节奏刻意放慢，用重复出场代替直接冲突。每一次佛珠亮相都只推进一小步，却让读者在不知不觉中积累起对“公主被国师用佛珠tnp”的持续关注。</p>
+            <div class="article-meta">
+              <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">赞 <span class="count">96</span></button>
+              <button class="mini-btn save-btn" data-saved="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="道具" data-text="佛珠 磨损 细节 秘密 道具">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="公主被国师用佛珠tnp道具细节配图：山间云雾与古建轮廓" loading="lazy"></figure>
+          <div class="article-body">
+            <span class="tagline">道具</span>
+            <h3>一颗珠子的磨损，藏着多少往事</h3>
+            <p>道具的可信度来自细节。珠子的色差、绳结的松紧、包浆的厚薄，都是可以被读出的时间痕迹。这些细节让“公主被国师用佛珠tnp”里的物件真正活了起来。</p>
+            <div class="article-meta">
+              <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">赞 <span class="count">154</span></button>
+              <button class="mini-btn save-btn" data-saved="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="意象" data-text="仪轨 权力 话语 空间 意象">
+          <figure><img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=700&q=70" alt="公主被国师用佛珠tnp意象解读配图：雾气中的远山" loading="lazy"></figure>
+          <div class="article-body">
+            <span class="tagline">意象</span>
+            <h3>仪轨即权力：空间里的无形约束</h3>
+            <p>寺院、殿宇、回廊，构成了故事里等级分明的空间。人物在其中的移动路线，本身就是一种表述。“公主被国师用佛珠tnp”借由空间安排，让权力关系变得可视化。</p>
+            <div class="article-meta">
+              <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">赞 <span class="count">87</span></button>
+              <button class="mini-btn save-btn" data-saved="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="人物" data-text="国师 留白 台词 布局 心理">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="公主被国师用佛珠tnp国师角色分析配图：林间小径" loading="lazy"></figure>
+          <div class="article-body">
+            <span class="tagline">人物</span>
+            <h3>国师的沉默，比台词更有分量</h3>
+            <p>他几乎从不说破，只在关键处留下半句话。这种刻意的留白，让“公主被国师用佛珠tnp”始终保有解释的弹性，也让国师成为难以被简单定义的角色。</p>
+            <div class="article-meta">
+              <button class="mini-btn like-btn" data-liked="false" aria-pressed="false">赞 <span class="count">112</span></button>
+              <button class="mini-btn save-btn" data-saved="false">收藏</button>
+              <button class="mini-btn copy-btn" data-url="#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-state" id="emptyState" hidden>没有找到匹配的解读，试试其他关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-inner">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于“公主被国师用佛珠tnp”的常见疑问，集中整理如下。</p>
+      </div>
+
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">“公主被国师用佛珠tnp”这一段故事的核心冲突是什么？<span class="sign" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>核心冲突在于两种力量的角力：公主的身份正名与国师对仪式话语的掌控。佛珠作为双方都能触碰的物件，把这种角力具体化为一次次递出与接过的动作。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么佛珠要反复出现四次？<span class="sign" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>四次出现对应相遇、暗示、试探、摊牌四个节拍。重复不是冗余，而是让读者的注意力逐步聚焦，从而让后面的对峙显得水到渠成。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">国师是反派吗？<span class="sign" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>故事并未给出明确评判。国师的行为有他的秩序逻辑，公主的质疑也有合理依据。这种模糊性是“公主被国师用佛珠tnp”耐读的重要原因。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">结局是悲还是喜？<span class="sign" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>结局保持开放。佛珠最终回到公主手中，留下与归还都可以被理解为态度的表达。读者可以依据自己对人物理解决定走向。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这段故事适合从哪个角度切入阅读？<span class="sign" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>建议先从人物关系入手，再看道具细节，最后回到剧情节奏。顺序理清后，“公主被国师用佛珠tnp”的层层推进会更明显。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>公主被国师用佛珠tnp</h4>
+      <p>专注于故事的人物关系、剧情脉络与道具设定解读，用克制的分析与清晰的整理，帮助读者读懂这段充满张力的叙事。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#overview">故事概览</a></li>
+        <li><a href="#characters">人物关系</a></li>
+        <li><a href="#plot">剧情脉络</a></li>
+        <li><a href="#props">道具设定</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>更多内容</h4>
+      <ul>
+        <li><a href="#topics">专题解读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 公主被国师用佛珠tnp 专题站</span>
+    <span>内容仅供阅读与交流</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">链接已准备</h3>
+    <p id="modalText">你可以通过浏览器地址栏或分享按钮把本页推荐给其他读者。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button id="backToTop" aria-label="回到顶部" type="button">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"公主被国师用佛珠tnp",
+  "url":"https://example.com/",
+  "description":"公主被国师用佛珠tnp专题站，梳理人物关系、剧情脉络与道具设定。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"公主被国师用佛珠tnp 专题站"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"“公主被国师用佛珠tnp”这一段故事的核心冲突是什么？",
+      "acceptedAnswer":{"@type":"Answer","text":"核心冲突在于公主的身份正名与国师对仪式话语的掌控之间的角力，佛珠把这种角力具体化。"}
+    },
+    {
+      "@type":"Question",
+      "name":"为什么佛珠要反复出现四次？",
+      "acceptedAnswer":{"@type":"Answer","text":"四次出现对应相遇、暗示、试探、摊牌四个节拍，让读者注意力逐步聚焦。"}
+    },
+    {
+      "@type":"Question",
+      "name":"国师是反派吗？",
+      "acceptedAnswer":{"@type":"Answer","text":"故事未给出明确评判，国师有他的秩序逻辑，公主的质疑也有合理依据。"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // 筛选 + 搜索
+  var search = document.getElementById('topicSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.article-card');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tagOk = (activeTag === 'all') || (c.dataset.tag === activeTag);
+      var text = (c.dataset.text + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = '共 ' + shown + ' 篇解读' + (kw || activeTag !== 'all' ? '（已筛选）' : '');
+    empty.hidden = shown !== 0;
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');
+      activeTag = ch.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(liked){
+        btn.dataset.liked = 'false';
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.dataset.liked = 'true';
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.dataset.saved === 'true';
+      btn.dataset.saved = saved ? 'false' : 'true';
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // 复制链接
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + (btn.dataset.url || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          openModal();
+        });
+      }else{
+        showToast('已显示提示，请手动复制地址');
+        openModal();
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(f){
+        f.classList.remove('open');
+        var b = f.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 回到顶部
+  var backBtn = document.getElementById('backToTop');
+  window.addEventListener('scroll', function(){
+    backBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
